@@ -16,6 +16,7 @@ import swData from 'react-intl/locale-data/sw';
 import teData from 'react-intl/locale-data/te';
 import thData from 'react-intl/locale-data/th';
 import trData from 'react-intl/locale-data/tr';
+import viData from 'react-intl/locale-data/vi';
 import ukData from 'react-intl/locale-data/uk';
 import zhData from 'react-intl/locale-data/zh';
 
@@ -41,5 +42,6 @@ export default {
   'th': thData,
   'tr-tr': trData,
   'uk': ukData,
+  'vi': viData,
   'zh-cn': zhData,
 };
